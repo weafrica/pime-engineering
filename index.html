@@ -5,6 +5,35 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pime Engineering — Precision in Mechanical Engineering</title>
 <meta name="description" content="Pime Engineering is a precision mechanical engineering workshop in Benoni, Gauteng — precision machining, metal fabrication and welding, mechanical installation, plant maintenance and equipment repairs.">
+<link rel="canonical" href="https://pimeeng.co.za/">
+<meta property="og:title" content="Pime Engineering — Precision in Mechanical Engineering">
+<meta property="og:description" content="Precision machining, fabrication, welding, plant maintenance and equipment repairs in Benoni, Gauteng.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pimeeng.co.za/">
+<meta property="og:image" content="https://pimeeng.co.za/images/img-004.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"LocalBusiness",
+  "name":"Pime Engineering",
+  "url":"https://pimeeng.co.za/",
+  "logo":"https://pimeeng.co.za/images/logo.png",
+  "image":"https://pimeeng.co.za/images/img-004.jpg",
+  "telephone":"+27759097129",
+  "email":"info@pimeeng.co.za",
+  "description":"Precision mechanical engineering workshop offering precision machining, metal fabrication and welding, mechanical installation, plant maintenance and equipment repairs.",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"11b Liverpool Road",
+    "addressLocality":"Benoni",
+    "addressRegion":"Gauteng",
+    "postalCode":"1501",
+    "addressCountry":"ZA"
+  },
+  "areaServed":"Gauteng"
+}
+</script>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚙️</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -45,7 +74,7 @@
     --navy-dark:#0F1E33;
   }
   *{box-sizing:border-box;}
-  html{scroll-behavior:smooth;}
+  html{scroll-behavior:smooth;scroll-padding-top:84px;}
   @media (prefers-reduced-motion: reduce){
     html{scroll-behavior:auto;}
     *{animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important;}
@@ -79,6 +108,11 @@
     outline:3px solid var(--gold-light);
     outline-offset:2px;
   }
+  .skip{
+    position:absolute;left:-9999px;top:8px;z-index:200;
+    background:var(--gold);color:#241B08;padding:10px 16px;font-weight:600;text-decoration:none;border-radius:var(--radius);
+  }
+  .skip:focus{left:12px;}
 
   /* ---------- Section label (diamond bullet, matches print profile) ---------- */
   .kicker{
@@ -307,6 +341,24 @@
   @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .svc-row .name{color:var(--gold-light);} }
   .svc-row .desc{color:var(--steel);font-size:0.98rem;}
 
+  /* ---------- Equipment we work on ---------- */
+  .equip-grid{margin-top:36px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
+  .equip-card{
+    background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--gold);
+    padding:24px 22px 22px;display:flex;flex-direction:column;
+  }
+  .equip-card h3{font-size:1.1rem;}
+  .equip-card p{color:var(--steel);font-size:0.92rem;margin:10px 0 0;flex:1;}
+  .equip-card a{
+    margin-top:16px;font-family:"Oswald",sans-serif;font-size:0.85rem;letter-spacing:0.04em;
+    font-weight:600;color:var(--navy);text-decoration:none;
+  }
+  .equip-card a:hover{text-decoration:underline;}
+  @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .equip-card a{color:var(--gold-light);} }
+  :root[data-theme="dark"] .equip-card a{color:var(--gold-light);}
+  @media (max-width:900px){ .equip-grid{grid-template-columns:1fr 1fr;} }
+  @media (max-width:560px){ .equip-grid{grid-template-columns:1fr;} }
+
   /* ---------- Process ---------- */
   .process{background:var(--navy-dark);color:#E9E3D2;}
   .process .kicker{color:var(--gold-light);}
@@ -406,6 +458,23 @@
   .lightbox .lb-next{right:20px;top:50%;transform:translateY(-50%);}
   .lightbox .lb-close:hover, .lightbox .lb-prev:hover, .lightbox .lb-next:hover{border-color:var(--gold-light);}
 
+  /* ---------- FAQ ---------- */
+  .faq{background:var(--paper);border-top:1px solid var(--line);}
+  .faq .wrap{display:grid;grid-template-columns:0.8fr 1.2fr;gap:64px;align-items:start;}
+  .faq-list{border-top:1px solid var(--line);}
+  .faq-item{border-bottom:1px solid var(--line);}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;cursor:pointer;
+    padding:20px 0;display:flex;justify-content:space-between;align-items:center;gap:16px;
+    font-family:"Oswald",sans-serif;font-size:1.08rem;font-weight:500;color:var(--navy);
+  }
+  :root[data-theme="dark"] .faq-q{color:var(--gold-light);}
+  @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .faq-q{color:var(--gold-light);} }
+  .faq-q .plus{flex:none;font-size:1.4rem;line-height:1;color:var(--gold);transition:transform 0.2s ease;}
+  .faq-item.open .faq-q .plus{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height 0.25s ease;}
+  .faq-a p{color:var(--steel);padding:0 0 20px;max-width:60ch;margin:0;}
+
   /* ---------- CTA band ---------- */
   .ctaband{
     background:var(--navy);
@@ -434,6 +503,8 @@
   .contact-list .val{font-weight:500;color:var(--ink);margin-top:2px;}
   .contact-list .val a{text-decoration:none;color:inherit;}
   .contact-list .val a:hover{color:var(--gold);}
+  .mapembed{margin-top:30px;border:1px solid var(--line);}
+  .mapembed iframe{display:block;width:100%;height:240px;border:0;}
 
   .quoteform{
     background:var(--cream);
@@ -481,6 +552,9 @@
     max-width:var(--maxw);margin:0 auto;
   }
 
+  /* ---------- Sticky mobile quick-contact bar ---------- */
+  .mobquotebar{display:none;}
+
   /* ---------- Mobile ---------- */
   @media (max-width:980px){
     nav.mainnav, .navcta .phonelink, .navcta .btn-gold{display:none;}
@@ -492,7 +566,7 @@
     .specitem:nth-child(3){border-left:none;}
     .specitem{border-left:1px solid rgba(255,255,255,0.12);}
     .specitem:nth-child(1),.specitem:nth-child(3){border-left:none;}
-    .about .wrap, .why .wrap, .contact .wrap{grid-template-columns:1fr;gap:40px;}
+    .about .wrap, .why .wrap, .contact .wrap, .faq .wrap{grid-template-columns:1fr;gap:40px;}
     .why-photos{height:320px;order:2;}
     .svc-row{grid-template-columns:56px 1fr;grid-template-areas:"code name" ". desc";}
     .svc-row .code{grid-area:code;}
@@ -501,6 +575,20 @@
     .gallery{grid-template-columns:repeat(2,1fr);}
     footer .wrap{grid-template-columns:1fr;gap:30px;}
     .row2{grid-template-columns:1fr;}
+  }
+  @media (max-width:760px){
+    .mobquotebar{
+      display:flex;position:fixed;left:0;right:0;bottom:0;z-index:45;
+      background:var(--navy-dark);border-top:2px solid var(--gold);
+      padding:10px 12px;gap:8px;
+    }
+    .mobquotebar a{
+      flex:1;text-align:center;padding:11px 6px;border-radius:3px;text-decoration:none;
+      font-family:"Oswald",sans-serif;font-weight:600;font-size:0.88rem;letter-spacing:0.02em;
+    }
+    .mobquotebar .mq-call, .mobquotebar .mq-wa{border:1px solid #4C5A73;color:#E9E3D2;}
+    .mobquotebar .mq-quote{background:var(--gold);color:#241B08;flex:1.3;}
+    body{padding-bottom:66px;}
   }
   @media (max-width:560px){
     .wrap{padding:0 20px;}
@@ -522,7 +610,7 @@
 </head>
 <body>
 
-<a href="#main" class="sr-only" style="position:absolute;left:-9999px;">Skip to content</a>
+<a href="#main" class="skip">Skip to content</a>
 
 <header class="topbar">
   <div class="wrap">
@@ -666,6 +754,35 @@
     </div>
   </section>
 
+  <section id="equipment" class="equipment">
+    <div class="wrap">
+      <div class="kicker">What We Make &amp; Repair</div>
+      <p class="section-intro">The kinds of equipment that come through our workshop most often — based on the work in our gallery.</p>
+      <div class="equip-grid">
+        <div class="equip-card">
+          <h3>Shafts &amp; Gears</h3>
+          <p>Custom, splined and threaded shafts, gears, crown wheel and pinion sets, bushings and sleeves.</p>
+          <a href="#work" data-filter="gears">See examples &rarr;</a>
+        </div>
+        <div class="equip-card">
+          <h3>Pumps &amp; Impellers</h3>
+          <p>Impeller reconditioning, pump housings, and work on submersible and vertical spindle pumps.</p>
+          <a href="#work" data-filter="pumps">See examples &rarr;</a>
+        </div>
+        <div class="equip-card">
+          <h3>Hydraulics</h3>
+          <p>Hydraulic cylinder barrels, rams and rods with clevis fittings, machined and assembled.</p>
+          <a href="#work" data-filter="hydraulics">See examples &rarr;</a>
+        </div>
+        <div class="equip-card">
+          <h3>Conveyor &amp; Pulleys</h3>
+          <p>Conveyor pulley repair and manufacture, including magnetic pulleys.</p>
+          <a href="#work" data-filter="conveyor">See examples &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="process" class="process">
     <div class="wrap">
       <div class="kicker">How We Work</div>
@@ -750,7 +867,7 @@
 <button class="filt" data-cat="conveyor">Conveyor &amp; Pulleys</button>
       </div>
       <div class="gallery" id="gallery">
-        <figure class="shot" data-cat="gears"><img loading="lazy" src="images/img-001.jpg" alt="Precision-machined shafts"><figcaption>Precision-machined shafts</figcaption></figure>
+<figure class="shot" data-cat="gears"><img loading="lazy" src="images/img-001.jpg" alt="Precision-machined shafts"><figcaption>Precision-machined shafts</figcaption></figure>
 <figure class="shot" data-cat="gears"><img loading="lazy" src="images/img-002.jpg" alt="Brass gear and threaded bushing components"><figcaption>Brass gear and threaded bushing components</figcaption></figure>
 <figure class="shot" data-cat="gears"><img loading="lazy" src="images/img-003.jpg" alt="Large steel gear"><figcaption>Large steel gear</figcaption></figure>
 <figure class="shot" data-cat="gears"><img loading="lazy" src="images/img-004.jpg" alt="Crown wheel and pinion gear set"><figcaption>Crown wheel and pinion gear set</figcaption></figure>
@@ -791,6 +908,41 @@
 <figure class="shot" data-cat="pumps"><img loading="lazy" src="images/img-039.jpg" alt="C5 pump"><figcaption>C5 pump</figcaption></figure>
 <figure class="shot" data-cat="pumps"><img loading="lazy" src="images/img-040.jpg" alt="RNE pump"><figcaption>RNE pump</figcaption></figure>
 <figure class="shot" data-cat="pumps"><img loading="lazy" src="images/img-041.jpg" alt="Vertical spindle pump"><figcaption>Vertical spindle pump</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="faq">
+    <div class="wrap">
+      <div>
+        <div class="kicker">Common Questions</div>
+        <p class="section-intro">Not sure where to start? Call or WhatsApp us on 075 909 7129 and we'll point you in the right direction.</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>How do I get a quote?</span><span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>Use the form below, call 075 909 7129 or send us a WhatsApp. Tell us what the part is, how many you need, and include a drawing or photos if you have them.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>Can you work from a sample part instead of a drawing?</span><span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>Yes. Bring in the worn or broken part, or send clear photos with measurements, and we'll advise on reproducing or repairing it.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>What materials can you work with?</span><span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>Tell us the material, or what the part does, when you enquire. We'll confirm what we can machine or fabricate it from before we quote.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>Can you repair a part instead of replacing it?</span><span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>Often, yes. Reconditioning and repair of pumps, impellers and gearboxes is a regular part of our work. Send photos and we'll tell you whether repair makes sense.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>Where do you work?</span><span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>Our workshop is at 11b Liverpool Road, Benoni, and we serve clients across Gauteng. Parts can be collected or delivered, and mechanical installation can be done on site.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>How long will my job take?</span><span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>It depends on the part, the material and how busy the workshop is. We'll give you a realistic timeline with your quote, before any work starts.</p></div>
+        </div>
       </div>
     </div>
   </section>
@@ -839,6 +991,9 @@
               <div class="val">2025/851240/07</div>
             </div>
           </div>
+        </div>
+        <div class="mapembed">
+          <iframe src="https://www.google.com/maps?q=11b+Liverpool+Road,+Benoni,+1501&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen title="Map showing Pime Engineering at 11b Liverpool Road, Benoni"></iframe>
         </div>
       </div>
 
@@ -895,7 +1050,7 @@
         <li><a href="#about">About</a></li>
         <li><a href="#process">How We Work</a></li>
         <li><a href="#work">Our Work</a></li>
-        <li><a href="#why">Why Us</a></li>
+        <li><a href="#faq">Common Questions</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </div>
@@ -913,6 +1068,12 @@
     <span>Company Reg. No. 2025/851240/07</span>
   </div>
 </footer>
+
+<div class="mobquotebar">
+  <a class="mq-call" href="tel:+27759097129">Call</a>
+  <a class="mq-wa" href="https://wa.me/27759097129" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="mq-quote" href="#contact">Request a quote</a>
+</div>
 
 <div class="lightbox" id="lightbox">
   <button class="lb-close" id="lbClose" aria-label="Close">
@@ -965,6 +1126,14 @@
   });
   window.__reapplyGalleryFilter = applyFilter;
 
+  // "See examples" links in the equipment section jump to the gallery with that filter on
+  document.querySelectorAll('[data-filter]').forEach(function(a){
+    a.addEventListener('click', function(){
+      var b = document.querySelector('.filt[data-cat="' + a.getAttribute('data-filter') + '"]');
+      if(b) b.click();
+    });
+  });
+
   var lb = document.getElementById('lightbox');
   var lbImg = document.getElementById('lbImg');
   var lbCap = document.getElementById('lbCap');
@@ -1000,6 +1169,25 @@
     if(e.key === 'Escape') closeLb();
     if(e.key === 'ArrowLeft') document.getElementById('lbPrev').click();
     if(e.key === 'ArrowRight') document.getElementById('lbNext').click();
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var ans = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+        i.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!wasOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+        ans.style.maxHeight = ans.scrollHeight + 'px';
+      }
+    });
   });
 
   // Quote form -> mailto

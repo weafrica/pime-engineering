@@ -3,3 +3,5 @@ Disallow: /accounts
 Disallow: /accounts/
 Disallow: /admin
 Disallow: /admin/
+
+Sitemap: https://pimeeng.co.za/sitemap.xml
