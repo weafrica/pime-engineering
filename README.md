@@ -46,10 +46,20 @@ project is ever paused, restore it from the Supabase dashboard.
 
 ## Editing the website
 
-Log in at `/admin` to change text, the logo, the hero photo, services,
-"Why choose us" items and gallery photos. Changes go live without touching
-code. Sections not covered by the editor (Process steps, contact details,
-footer) are edited in `index.html`.
+Log in at `/admin` and press **Save changes** — edits go live straight away,
+no code needed. You can change:
+
+- logo, hero headline/photo/captions, About text and photo
+- services, "What we make & repair" cards, "How we work" steps, "Why choose us"
+- FAQ questions and answers
+- contact details (phone, email, address, registration number) — updated
+  everywhere on the site at once
+- gallery photos: add (several at once), replace, retitle, re-categorise,
+  reorder, delete
+
+Photos are shrunk automatically before upload. If a list is emptied, the site
+falls back to the text built into `index.html`. Section headings, the footer
+link columns and the SEO/search markup are still edited in `index.html`.
 
 ## Notes on Accounts
 

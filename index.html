@@ -363,7 +363,7 @@
   .process{background:var(--navy-dark);color:#E9E3D2;}
   .process .kicker{color:var(--gold-light);}
   .process .section-intro{color:#9AA4B5;}
-  .proc-list{margin-top:44px;display:grid;grid-template-columns:repeat(5,1fr);gap:0;}
+  .proc-list{margin-top:44px;display:grid;grid-template-columns:repeat(var(--n,5),1fr);gap:0;}
   .proc-step{position:relative;padding:0 22px 0 0;border-right:1px solid rgba(255,255,255,0.12);}
   .proc-step:last-child{border-right:none;padding-right:0;}
   .proc-step .n{
@@ -627,9 +627,9 @@
       <a href="/admin">Login</a>
     </nav>
     <div class="navcta">
-      <a class="phonelink" href="tel:+27759097129">
+      <a class="phonelink" href="tel:+27759097129" data-chref="tel">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-        075 909 7129
+        <span data-ctext="phone">075 909 7129</span>
       </a>
       <a class="btn btn-gold" href="#contact">Request a quote</a>
       <button class="hamburger" id="hamOpen" aria-label="Open menu">
@@ -665,7 +665,7 @@
         <p class="lede" id="heroSubEl">Pime Engineering is a precision mechanical engineering workshop in Benoni, Gauteng — machining, fabrication and welding, mechanical installation, plant maintenance and equipment repairs, all done in-house.</p>
         <div class="ctas">
           <a class="btn btn-gold" href="#contact">Request a quote</a>
-          <a class="btn btn-ink" href="tel:+27759097129">Call 075 909 7129</a>
+          <a class="btn btn-ink" href="tel:+27759097129" data-chref="tel">Call <span data-ctext="phone">075 909 7129</span></a>
         </div>
       </div>
       <div class="hero-figure">
@@ -689,11 +689,11 @@
       </div>
       <div class="specitem">
         <div class="label">REG. NO.</div>
-        <div class="value">2025/851240/07</div>
+        <div class="value" data-ctext="reg">2025/851240/07</div>
       </div>
       <div class="specitem">
         <div class="label">CONTACT</div>
-        <div class="value"><a href="tel:+27759097129">075 909 7129</a></div>
+        <div class="value"><a href="tel:+27759097129" data-chref="tel" data-ctext="phone">075 909 7129</a></div>
       </div>
     </div>
   </section>
@@ -710,7 +710,7 @@
         </div>
       </div>
       <div class="about-figure">
-        <img src="images/img-014.jpg" alt="Precision lathe work in progress in the Pime Engineering workshop">
+        <img id="aboutImgEl" src="images/img-014.jpg" alt="Precision lathe work in progress in the Pime Engineering workshop">
       </div>
     </div>
   </section>
@@ -758,7 +758,7 @@
     <div class="wrap">
       <div class="kicker">What We Make &amp; Repair</div>
       <p class="section-intro">The kinds of equipment that come through our workshop most often — based on the work in our gallery.</p>
-      <div class="equip-grid">
+      <div class="equip-grid" id="equipGridEl">
         <div class="equip-card">
           <h3>Shafts &amp; Gears</h3>
           <p>Custom, splined and threaded shafts, gears, crown wheel and pinion sets, bushings and sleeves.</p>
@@ -787,7 +787,7 @@
     <div class="wrap">
       <div class="kicker">How We Work</div>
       <p class="section-intro">From first enquiry to a finished, inspected component — the same process, every time.</p>
-      <div class="proc-list">
+      <div class="proc-list" id="procListEl">
         <div class="proc-step">
           <div class="n">01</div>
           <h3>Enquiry &amp; drawings</h3>
@@ -820,8 +820,8 @@
   <section id="why" class="why">
     <div class="wrap">
       <div class="why-photos">
-        <img class="p1" src="images/img-041.jpg" alt="Vertical spindle pump built by Pime Engineering">
-        <img class="p2" src="images/img-021.jpg" alt="Hydraulic cylinder barrels with clevis linkages">
+        <img id="whyImg1El" class="p1" src="images/img-041.jpg" alt="Vertical spindle pump built by Pime Engineering">
+        <img id="whyImg2El" class="p2" src="images/img-021.jpg" alt="Hydraulic cylinder barrels with clevis linkages">
       </div>
       <div>
         <div class="kicker">Why Choose Us</div>
@@ -916,12 +916,12 @@
     <div class="wrap">
       <div>
         <div class="kicker">Common Questions</div>
-        <p class="section-intro">Not sure where to start? Call or WhatsApp us on 075 909 7129 and we'll point you in the right direction.</p>
+        <p class="section-intro">Not sure where to start? Call or WhatsApp us and we'll point you in the right direction.</p>
       </div>
-      <div class="faq-list">
+      <div class="faq-list" id="faqListEl">
         <div class="faq-item">
           <button class="faq-q" aria-expanded="false"><span>How do I get a quote?</span><span class="plus" aria-hidden="true">+</span></button>
-          <div class="faq-a"><p>Use the form below, call 075 909 7129 or send us a WhatsApp. Tell us what the part is, how many you need, and include a drawing or photos if you have them.</p></div>
+          <div class="faq-a"><p>Use the form below, give us a call or send a WhatsApp. Tell us what the part is, how many you need, and include a drawing or photos if you have them.</p></div>
         </div>
         <div class="faq-item">
           <button class="faq-q" aria-expanded="false"><span>Can you work from a sample part instead of a drawing?</span><span class="plus" aria-hidden="true">+</span></button>
@@ -937,7 +937,7 @@
         </div>
         <div class="faq-item">
           <button class="faq-q" aria-expanded="false"><span>Where do you work?</span><span class="plus" aria-hidden="true">+</span></button>
-          <div class="faq-a"><p>Our workshop is at 11b Liverpool Road, Benoni, and we serve clients across Gauteng. Parts can be collected or delivered, and mechanical installation can be done on site.</p></div>
+          <div class="faq-a"><p>Our workshop is in Benoni and we serve clients across Gauteng. Parts can be collected or delivered, and mechanical installation can be done on site.</p></div>
         </div>
         <div class="faq-item">
           <button class="faq-q" aria-expanded="false"><span>How long will my job take?</span><span class="plus" aria-hidden="true">+</span></button>
@@ -952,7 +952,7 @@
       <h2>Have a component that needs machining, fabricating or repairing?</h2>
       <div class="ctas">
         <a class="btn btn-gold" href="#contact">Request a quote</a>
-        <a class="btn btn-outline" href="tel:+27759097129">Call 075 909 7129</a>
+        <a class="btn btn-outline" href="tel:+27759097129" data-chref="tel">Call <span data-ctext="phone">075 909 7129</span></a>
       </div>
     </div>
   </section>
@@ -967,33 +967,33 @@
             <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
             <div>
               <div class="label">Address</div>
-              <div class="val">11b Liverpool Road, Benoni, 1501<br><a href="https://www.google.com/maps/search/?api=1&query=11b+Liverpool+Road%2C+Benoni%2C+1501" target="_blank" rel="noopener">Get directions →</a></div>
+              <div class="val"><span data-ctext="address">11b Liverpool Road, Benoni, 1501</span><br><a href="https://www.google.com/maps/search/?api=1&query=11b+Liverpool+Road%2C+Benoni%2C+1501" target="_blank" rel="noopener" data-chref="dir">Get directions →</a></div>
             </div>
           </div>
           <div class="row">
             <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
             <div>
               <div class="label">Phone &amp; WhatsApp</div>
-              <div class="val"><a href="tel:+27759097129">075 909 7129</a> &nbsp;·&nbsp; <a href="https://wa.me/27759097129" target="_blank" rel="noopener">WhatsApp</a></div>
+              <div class="val"><a href="tel:+27759097129" data-chref="tel" data-ctext="phone">075 909 7129</a> &nbsp;·&nbsp; <a href="https://wa.me/27759097129" target="_blank" rel="noopener" data-chref="wa">WhatsApp</a></div>
             </div>
           </div>
           <div class="row">
             <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M22 6l-10 7L2 6"/></svg></span>
             <div>
               <div class="label">Email</div>
-              <div class="val"><a href="mailto:info@pimeeng.co.za">info@pimeeng.co.za</a></div>
+              <div class="val"><a href="mailto:info@pimeeng.co.za" data-chref="mailto" data-ctext="email">info@pimeeng.co.za</a></div>
             </div>
           </div>
           <div class="row">
             <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="1"/><path d="M8 2v4M16 2v4M3 10h18"/></svg></span>
             <div>
               <div class="label">Company Reg. No.</div>
-              <div class="val">2025/851240/07</div>
+              <div class="val" data-ctext="reg">2025/851240/07</div>
             </div>
           </div>
         </div>
         <div class="mapembed">
-          <iframe src="https://www.google.com/maps?q=11b+Liverpool+Road,+Benoni,+1501&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen title="Map showing Pime Engineering at 11b Liverpool Road, Benoni"></iframe>
+          <iframe data-cmap src="https://www.google.com/maps?q=11b+Liverpool+Road,+Benoni,+1501&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen title="Map showing Pime Engineering at 11b Liverpool Road, Benoni"></iframe>
         </div>
       </div>
 
@@ -1019,7 +1019,7 @@
           <textarea id="qdetails" name="details" required placeholder="What do you need machined, fabricated or repaired?"></textarea>
         </div>
         <button type="submit" class="btn btn-gold">Send via email</button>
-        <p class="formnote">Opens your email app with the details filled in, addressed to info@pimeeng.co.za.</p>
+        <p class="formnote">Opens your email app with the details filled in, addressed to <span data-ctext="email">info@pimeeng.co.za</span>.</p>
       </form>
     </div>
   </section>
@@ -1057,21 +1057,21 @@
     <div>
       <h4>GET IN TOUCH</h4>
       <ul>
-        <li>11b Liverpool Road, Benoni, 1501</li>
-        <li><a href="tel:+27759097129">075 909 7129</a></li>
-        <li><a href="mailto:info@pimeeng.co.za">info@pimeeng.co.za</a></li>
+        <li data-ctext="address">11b Liverpool Road, Benoni, 1501</li>
+        <li><a href="tel:+27759097129" data-chref="tel" data-ctext="phone">075 909 7129</a></li>
+        <li><a href="mailto:info@pimeeng.co.za" data-chref="mailto" data-ctext="email">info@pimeeng.co.za</a></li>
       </ul>
     </div>
   </div>
   <div class="subfoot">
     <span>© 2026 Pime Engineering. All rights reserved.</span>
-    <span>Company Reg. No. 2025/851240/07</span>
+    <span>Company Reg. No. <span data-ctext="reg">2025/851240/07</span></span>
   </div>
 </footer>
 
 <div class="mobquotebar">
-  <a class="mq-call" href="tel:+27759097129">Call</a>
-  <a class="mq-wa" href="https://wa.me/27759097129" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="mq-call" href="tel:+27759097129" data-chref="tel">Call</a>
+  <a class="mq-wa" href="https://wa.me/27759097129" target="_blank" rel="noopener" data-chref="wa">WhatsApp</a>
   <a class="mq-quote" href="#contact">Request a quote</a>
 </div>
 
@@ -1126,12 +1126,12 @@
   });
   window.__reapplyGalleryFilter = applyFilter;
 
-  // "See examples" links in the equipment section jump to the gallery with that filter on
-  document.querySelectorAll('[data-filter]').forEach(function(a){
-    a.addEventListener('click', function(){
-      var b = document.querySelector('.filt[data-cat="' + a.getAttribute('data-filter') + '"]');
-      if(b) b.click();
-    });
+  // "See examples" links (equipment cards) jump to the gallery with that filter on
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('[data-filter]');
+    if(!a) return;
+    var b = document.querySelector('.filt[data-cat="' + a.getAttribute('data-filter') + '"]');
+    if(b) b.click();
   });
 
   var lb = document.getElementById('lightbox');
@@ -1171,23 +1171,24 @@
     if(e.key === 'ArrowRight') document.getElementById('lbNext').click();
   });
 
-  // FAQ accordion
-  document.querySelectorAll('.faq-item').forEach(function(item){
-    var btn = item.querySelector('.faq-q');
-    var ans = item.querySelector('.faq-a');
-    btn.addEventListener('click', function(){
-      var wasOpen = item.classList.contains('open');
-      document.querySelectorAll('.faq-item').forEach(function(i){
-        i.classList.remove('open');
-        i.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
-        i.querySelector('.faq-a').style.maxHeight = null;
-      });
-      if(!wasOpen){
-        item.classList.add('open');
-        btn.setAttribute('aria-expanded', 'true');
-        ans.style.maxHeight = ans.scrollHeight + 'px';
-      }
+  // FAQ accordion (event-delegated so it survives live-content rebuilds)
+  var faqList = document.getElementById('faqListEl');
+  faqList.addEventListener('click', function(e){
+    var btn = e.target.closest('.faq-q');
+    if(!btn) return;
+    var item = btn.closest('.faq-item');
+    var wasOpen = item.classList.contains('open');
+    faqList.querySelectorAll('.faq-item').forEach(function(i){
+      i.classList.remove('open');
+      i.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+      i.querySelector('.faq-a').style.maxHeight = null;
     });
+    if(!wasOpen){
+      item.classList.add('open');
+      btn.setAttribute('aria-expanded', 'true');
+      var ans = item.querySelector('.faq-a');
+      ans.style.maxHeight = ans.scrollHeight + 'px';
+    }
   });
 
   // Quote form -> mailto
@@ -1204,7 +1205,7 @@
       'Email: ' + email + '\n\n' +
       'Project details:\n' + details
     );
-    window.location.href = 'mailto:info@pimeeng.co.za?subject=' + subject + '&body=' + body;
+    window.location.href = 'mailto:' + (window.__contactEmail || 'info@pimeeng.co.za') + '?subject=' + subject + '&body=' + body;
   });
 })();
 </script>
@@ -1221,6 +1222,12 @@
     var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJreXh6Z2tha2lpcGFncnpucHN3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTAxOTczMzAsImV4cCI6MjEwNTc3MzMzMH0.ASZXz153t4hlXcMDOOkFtdSikYQVFcQTsOGlzF-3Thc";
     var sb = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
+    function esc(s){
+      return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
+        return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+      });
+    }
+    function all(sel){ return document.querySelectorAll(sel); }
     function setText(id, val){
       if(!val) return;
       var el = document.getElementById(id);
@@ -1232,12 +1239,44 @@
       if(el) el.src = url;
     }
 
+    // Contact details appear in many places (menu, hero, footer, links...).
+    // Elements are tagged data-ctext / data-chref so one edit updates them all.
+    function applyContact(c){
+      c = c || {};
+      var phone = String(c.phone || '').trim();
+      if(phone){
+        var digits = phone.replace(/\D/g, '');
+        if(digits.charAt(0) === '0') digits = '27' + digits.slice(1);
+        all('[data-ctext="phone"]').forEach(function(e){ e.textContent = phone; });
+        all('[data-chref="tel"]').forEach(function(e){ e.setAttribute('href', 'tel:+' + digits); });
+        all('[data-chref="wa"]').forEach(function(e){ e.setAttribute('href', 'https://wa.me/' + digits); });
+      }
+      var email = String(c.email || '').trim();
+      if(email){
+        window.__contactEmail = email;
+        all('[data-ctext="email"]').forEach(function(e){ e.textContent = email; });
+        all('[data-chref="mailto"]').forEach(function(e){ e.setAttribute('href', 'mailto:' + email); });
+      }
+      var address = String(c.address || '').trim();
+      if(address){
+        var enc = encodeURIComponent(address);
+        all('[data-ctext="address"]').forEach(function(e){ e.textContent = address; });
+        all('[data-chref="dir"]').forEach(function(e){ e.setAttribute('href', 'https://www.google.com/maps/search/?api=1&query=' + enc); });
+        all('[data-cmap]').forEach(function(e){ e.setAttribute('src', 'https://www.google.com/maps?q=' + enc + '&output=embed'); });
+      }
+      var reg = String(c.reg || '').trim();
+      if(reg) all('[data-ctext="reg"]').forEach(function(e){ e.textContent = reg; });
+    }
+
     sb.from('site_content').select('data').eq('id', true).single().then(function(res){
       if(res.error || !res.data) return;
       var d = res.data.data || {};
 
       setImg('logoEl1', d.logo_url); setImg('logoEl2', d.logo_url); setImg('logoEl3', d.logo_url);
       setImg('heroImgEl', d.hero_image_url);
+      setImg('aboutImgEl', d.about_image_url);
+      setImg('whyImg1El', d.why_photo1_url);
+      setImg('whyImg2El', d.why_photo2_url);
       setText('heroHeadlineEl', d.hero_headline);
       setText('heroSubEl', d.hero_sub);
       setText('heroCapLeftEl', d.hero_caption_left);
@@ -1245,50 +1284,58 @@
       setText('aboutP1El', d.about_p1);
       setText('aboutP2El', d.about_p2);
       setText('missionEl', d.mission);
+      if(d.contact) applyContact(d.contact);
 
       if(Array.isArray(d.services) && d.services.length){
         var svcWrap = document.getElementById('svcListEl');
-        svcWrap.innerHTML = '';
-        d.services.forEach(function(s){
-          var row = document.createElement('div');
-          row.className = 'svc-row';
-          row.innerHTML =
-            '<div class="code">' + (s.code || '') + '</div>' +
-            '<div class="name">' + (s.name || '') + '</div>' +
-            '<div class="desc">' + (s.desc || '') + '</div>';
-          svcWrap.appendChild(row);
-        });
+        svcWrap.innerHTML = d.services.map(function(s){
+          return '<div class="svc-row"><div class="code">' + esc(s.code) + '</div>' +
+                 '<div class="name">' + esc(s.name) + '</div>' +
+                 '<div class="desc">' + esc(s.desc) + '</div></div>';
+        }).join('');
+      }
+
+      if(Array.isArray(d.equipment) && d.equipment.length){
+        document.getElementById('equipGridEl').innerHTML = d.equipment.map(function(it){
+          return '<div class="equip-card"><h3>' + esc(it.title) + '</h3><p>' + esc(it.desc) + '</p>' +
+                 (it.filter ? '<a href="#work" data-filter="' + esc(it.filter) + '">See examples &rarr;</a>' : '') +
+                 '</div>';
+        }).join('');
+      }
+
+      if(Array.isArray(d.process) && d.process.length){
+        var pl = document.getElementById('procListEl');
+        pl.style.setProperty('--n', Math.min(d.process.length, 5));
+        pl.innerHTML = d.process.map(function(s, i){
+          return '<div class="proc-step"><div class="n">' + ('0' + (i + 1)).slice(-2) + '</div>' +
+                 '<h3>' + esc(s.title) + '</h3><p>' + esc(s.desc) + '</p></div>';
+        }).join('');
       }
 
       if(Array.isArray(d.why) && d.why.length){
-        var whyWrap = document.getElementById('whyGridEl');
         var genericIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/></svg>';
-        whyWrap.innerHTML = '';
-        d.why.forEach(function(w){
-          var item = document.createElement('div');
-          item.className = 'why-item';
-          item.innerHTML =
-            '<span class="icon">' + genericIcon + '</span>' +
-            '<h3>' + (w.title || '') + '</h3>' +
-            '<p>' + (w.desc || '') + '</p>';
-          whyWrap.appendChild(item);
-        });
+        document.getElementById('whyGridEl').innerHTML = d.why.map(function(w){
+          return '<div class="why-item"><span class="icon">' + genericIcon + '</span>' +
+                 '<h3>' + esc(w.title) + '</h3><p>' + esc(w.desc) + '</p></div>';
+        }).join('');
+      }
+
+      if(Array.isArray(d.faq) && d.faq.length){
+        document.getElementById('faqListEl').innerHTML = d.faq.map(function(f){
+          return '<div class="faq-item"><button class="faq-q" aria-expanded="false"><span>' + esc(f.q) +
+                 '</span><span class="plus" aria-hidden="true">+</span></button>' +
+                 '<div class="faq-a"><p>' + esc(f.a) + '</p></div></div>';
+        }).join('');
       }
     }).catch(function(){});
 
     sb.from('gallery_items').select('*').order('sort_order').then(function(res){
       if(res.error || !res.data || !res.data.length) return;
-      var grid = document.getElementById('gallery');
-      grid.innerHTML = '';
-      res.data.forEach(function(item){
-        var fig = document.createElement('figure');
-        fig.className = 'shot';
-        fig.setAttribute('data-cat', item.category || 'gears');
-        fig.innerHTML =
-          '<img loading="lazy" src="' + item.image_url + '" alt="' + (item.title || '').replace(/"/g,'&quot;') + '">' +
-          '<figcaption>' + (item.title || '') + '</figcaption>';
-        grid.appendChild(fig);
-      });
+      document.getElementById('gallery').innerHTML = res.data.map(function(item){
+        return '<figure class="shot" data-cat="' + esc(item.category || 'gears') + '">' +
+               '<img loading="lazy" src="' + esc(item.image_url) + '" alt="' + esc(item.title) + '">' +
+               '<figcaption>' + esc(item.title) + '</figcaption></figure>';
+      }).join('');
       if(window.__reapplyGalleryFilter) window.__reapplyGalleryFilter();
     }).catch(function(){});
   } catch(e){
