@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pime Engineering — Precision in Mechanical Engineering</title>
-<meta name="description" content="Pime Engineering is a precision mechanical engineering workshop in Benoni, Gauteng — precision machining, metal fabrication and welding, mechanical installation, plant maintenance and equipment repairs.">
+<meta name="description" content="Precision mechanical engineering workshop in Benoni, Gauteng: machining, fabrication and welding, plant maintenance and equipment repairs.">
 <link rel="canonical" href="https://pimeeng.co.za/">
 <meta property="og:title" content="Pime Engineering — Precision in Mechanical Engineering">
 <meta property="og:description" content="Precision machining, fabrication, welding, plant maintenance and equipment repairs in Benoni, Gauteng.">
@@ -31,8 +31,12 @@
     "postalCode":"1501",
     "addressCountry":"ZA"
   },
-  "areaServed":"Gauteng"
+  "areaServed":"Gauteng",
+  "hasOfferCatalog":{"@type": "OfferCatalog", "name": "Engineering services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Mechanical Engineering", "description": "General mechanical engineering work spanning shafts, gearing, pump components and structural parts."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Metal Fabrication & Welding", "description": "Structural fabrication and welding to suit custom brackets, housings and on-site repairs."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Mechanical Installation", "description": "On-site installation of mechanical equipment and components, fitted to spec."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Precision Machining", "description": "Turning, milling and boring held to close tolerance — from small shafts to large housings."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Plant Maintenance", "description": "Scheduled and breakdown maintenance that keeps plant and equipment running."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Equipment Repairs", "description": "Reconditioning and repair of pumps, gearboxes and other mechanical equipment."}}]}
 }
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Pime Engineering","url":"https://pimeeng.co.za/"}
 </script>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚙️</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -762,22 +766,22 @@
         <div class="equip-card">
           <h3>Shafts &amp; Gears</h3>
           <p>Custom, splined and threaded shafts, gears, crown wheel and pinion sets, bushings and sleeves.</p>
-          <a href="#work" data-filter="gears">See examples &rarr;</a>
+          <a href="/work/shafts-gears/">See examples &rarr;</a>
         </div>
         <div class="equip-card">
           <h3>Pumps &amp; Impellers</h3>
           <p>Impeller reconditioning, pump housings, and work on submersible and vertical spindle pumps.</p>
-          <a href="#work" data-filter="pumps">See examples &rarr;</a>
+          <a href="/work/pumps-impellers/">See examples &rarr;</a>
         </div>
         <div class="equip-card">
           <h3>Hydraulics</h3>
           <p>Hydraulic cylinder barrels, rams and rods with clevis fittings, machined and assembled.</p>
-          <a href="#work" data-filter="hydraulics">See examples &rarr;</a>
+          <a href="/work/hydraulics/">See examples &rarr;</a>
         </div>
         <div class="equip-card">
           <h3>Conveyor &amp; Pulleys</h3>
           <p>Conveyor pulley repair and manufacture, including magnetic pulleys.</p>
-          <a href="#work" data-filter="conveyor">See examples &rarr;</a>
+          <a href="/work/conveyor-pulleys/">See examples &rarr;</a>
         </div>
       </div>
     </div>
@@ -1045,13 +1049,13 @@
       </ul>
     </div>
     <div>
-      <h4>COMPANY</h4>
+      <h4>WHAT WE MAKE</h4>
       <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#process">How We Work</a></li>
-        <li><a href="#work">Our Work</a></li>
-        <li><a href="#faq">Common Questions</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="/work/shafts-gears/">Shafts &amp; Gears</a></li>
+        <li><a href="/work/pumps-impellers/">Pumps &amp; Impellers</a></li>
+        <li><a href="/work/hydraulics/">Hydraulics</a></li>
+        <li><a href="/work/conveyor-pulleys/">Conveyor &amp; Pulleys</a></li>
+        <li><a href="#work">All our work</a></li>
       </ul>
     </div>
     <div>
@@ -1222,6 +1226,7 @@
     var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJreXh6Z2tha2lpcGFncnpucHN3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTAxOTczMzAsImV4cCI6MjEwNTc3MzMzMH0.ASZXz153t4hlXcMDOOkFtdSikYQVFcQTsOGlzF-3Thc";
     var sb = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
+    var PAGES = {gears:'/work/shafts-gears/', pumps:'/work/pumps-impellers/', hydraulics:'/work/hydraulics/', conveyor:'/work/conveyor-pulleys/'};
     function esc(s){
       return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
         return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
@@ -1298,7 +1303,7 @@
       if(Array.isArray(d.equipment) && d.equipment.length){
         document.getElementById('equipGridEl').innerHTML = d.equipment.map(function(it){
           return '<div class="equip-card"><h3>' + esc(it.title) + '</h3><p>' + esc(it.desc) + '</p>' +
-                 (it.filter ? '<a href="#work" data-filter="' + esc(it.filter) + '">See examples &rarr;</a>' : '') +
+                 (PAGES[it.filter] ? '<a href="' + PAGES[it.filter] + '">See examples &rarr;</a>' : '') +
                  '</div>';
         }).join('');
       }

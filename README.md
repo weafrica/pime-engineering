@@ -4,6 +4,9 @@ Everything lives in this one repo and is plain static HTML/CSS/JS (no build
 step). Vercel deploys it as-is.
 
 - `/` — public marketing site (`index.html`, `images/`)
+- `/work/<product>/` — one page per product group (shafts-gears, pumps-impellers,
+  hydraulics, conveyor-pulleys), so each can be found on Google. Shared styles
+  live in `assets/site.css`; `sitemap.xml` lists the pages and photos.
 - `/accounts` — private bookkeeping app (invoices, receipts, expenses,
   ledger, trial balance, income statement, balance sheet)
 - `/admin` — private Site Content Editor (logo, hero, about, services,

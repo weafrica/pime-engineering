@@ -1,7 +1,196 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://pimeeng.co.za/</loc>
+    <lastmod>2026-11-26</lastmod>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-004.jpg</image:loc>
+      <image:title>Machined crown wheel and pinion gear set</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pimeeng.co.za/work/shafts-gears/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-001.jpg</image:loc>
+      <image:title>Precision-machined shafts</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-002.jpg</image:loc>
+      <image:title>Brass gear and threaded bushing components</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-003.jpg</image:loc>
+      <image:title>Large steel gear</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-004.jpg</image:loc>
+      <image:title>Crown wheel and pinion gear set</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-005.jpg</image:loc>
+      <image:title>Machined bevel gear component</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-009.jpg</image:loc>
+      <image:title>Threaded shaft with keyway</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-010.jpg</image:loc>
+      <image:title>Splined shaft with keyway</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-013.jpg</image:loc>
+      <image:title>Machined ring / flange</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-014.jpg</image:loc>
+      <image:title>Precision lathe work in progress</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-015.jpg</image:loc>
+      <image:title>Machined clevis / eye-mount blocks</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-016.jpg</image:loc>
+      <image:title>Polished cylindrical rods</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-017.jpg</image:loc>
+      <image:title>Finished shafts and tie rods</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-019.jpg</image:loc>
+      <image:title>Stacked machined flange rings</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-020.jpg</image:loc>
+      <image:title>Machined eye-bolt assemblies</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-022.jpg</image:loc>
+      <image:title>Machined hub / flange housings</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-027.jpg</image:loc>
+      <image:title>Machined sleeve / bore component</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-028.jpg</image:loc>
+      <image:title>Machined bushing / sleeve with keyway</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-029.jpg</image:loc>
+      <image:title>Batch of threaded collar / bushing components</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-030.jpg</image:loc>
+      <image:title>Racked threaded bushings and end caps</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-038.jpg</image:loc>
+      <image:title>Gears</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pimeeng.co.za/work/pumps-impellers/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-006.jpg</image:loc>
+      <image:title>Balanced impellers / fan wheels</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-007.jpg</image:loc>
+      <image:title>Reconditioned pump impeller</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-008.jpg</image:loc>
+      <image:title>Impeller undergoing machining</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-011.jpg</image:loc>
+      <image:title>Pump housing component</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-032.jpg</image:loc>
+      <image:title>Submersible pumps</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-039.jpg</image:loc>
+      <image:title>C5 pump</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-040.jpg</image:loc>
+      <image:title>RNE pump</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-041.jpg</image:loc>
+      <image:title>Vertical spindle pump</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pimeeng.co.za/work/hydraulics/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-018.jpg</image:loc>
+      <image:title>Hydraulic cylinder rod on fabrication stand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-021.jpg</image:loc>
+      <image:title>Hydraulic cylinder barrels with clevis linkages</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-023.jpg</image:loc>
+      <image:title>Hydraulic rams with clevis fittings</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-024.jpg</image:loc>
+      <image:title>Hydraulic rams, alternate view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-025.jpg</image:loc>
+      <image:title>Hydraulic cylinder assemblies</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-026.jpg</image:loc>
+      <image:title>Finished cylinder units, packed for delivery</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-031.jpg</image:loc>
+      <image:title>Hydraulic cylinder rods</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pimeeng.co.za/work/conveyor-pulleys/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-012.jpg</image:loc>
+      <image:title>Machined pulley and bushing sets</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-033.jpg</image:loc>
+      <image:title>Conveyor pulley repair and manufacture</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-034.jpg</image:loc>
+      <image:title>Conveyor pulley repair and manufacture</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-035.jpg</image:loc>
+      <image:title>Conveyor pulley repair and manufacture</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-036.jpg</image:loc>
+      <image:title>Conveyor pulley repair and manufacture</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://pimeeng.co.za/images/img-037.jpg</image:loc>
+      <image:title>Magnetic pulleys</image:title>
+    </image:image>
   </url>
 </urlset>
